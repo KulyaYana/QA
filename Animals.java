@@ -1,5 +1,5 @@
-public class Lesson_3 {
-    public static void Lesson_3(String[] args) {
+public class Animals {
+    public static void Animals(String[] args) {
         // Создание животных
         Dog bobik = new Dog("Бобик");
         Dog sharik = new Dog("Шарик");
